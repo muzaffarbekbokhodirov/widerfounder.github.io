@@ -1,0 +1,4 @@
+project_id = "wider-learning-platform"
+
+[functions.ai-tutor]
+verify_jwt = true
